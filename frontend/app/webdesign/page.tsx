@@ -70,6 +70,21 @@ export default function WebdesignPagina() {
         </div>
       </section>
 
+      <section className="max-w-5xl mx-auto px-5 pt-14">
+        <div className="border border-gray-200 rounded-xl p-6 sm:p-8 grid sm:grid-cols-[1fr_auto] gap-6 items-center">
+          <div>
+            <p className="text-sm font-semibold text-violet-600">Ook maatwerk</p>
+            <h2 className="mt-1 text-xl font-bold text-gray-900">Urenportaal voor een bemiddelaar van zzp&apos;ers</h2>
+            <p className="mt-2 text-gray-600 max-w-2xl">
+              Elke week krijgen de zzp&apos;ers een persoonlijke link om hun uren in te vullen, zonder account. De
+              opdrachtgever keurt de uren met één klik goed of af, het kantoor ziet alles op één plek en zet het met
+              een druk op de knop in Excel. Een website is vaak pas het begin: ook zulke portalen bouwen we.
+            </p>
+          </div>
+          <a href="#aanvraag" className="justify-self-start font-medium text-gray-900 bg-gray-100 hover:bg-gray-200 px-4 py-2.5 rounded-lg whitespace-nowrap">Vertel wat u nodig heeft</a>
+        </div>
+      </section>
+
       <section className="max-w-5xl mx-auto px-5 py-14">
         <h2 className="text-2xl font-bold text-gray-900">Zo werkt het</h2>
         <ol className="mt-6 grid sm:grid-cols-3 gap-6">
