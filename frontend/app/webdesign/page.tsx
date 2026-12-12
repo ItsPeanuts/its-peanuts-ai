@@ -97,7 +97,7 @@ export default function WebdesignPagina() {
                 <p className="font-semibold text-gray-900">{p.naam}</p>
                 <p className="text-sm text-gray-500">{p.voor}</p>
                 <p className="mt-4 text-3xl font-bold text-gray-900">€ {p.prijs}</p>
-                <p className="text-sm text-gray-500">eenmalig, plus € {p.maand} per maand</p>
+                <p className="text-sm text-gray-500">eenmalig, plus € {p.maand} per maand, excl. btw</p>
                 <ul className="mt-5 space-y-2 text-sm text-gray-700">
                   {p.punten.map(pt => <li key={pt} className="flex gap-2"><span className="text-emerald-600">✓</span>{pt}</li>)}
                 </ul>
