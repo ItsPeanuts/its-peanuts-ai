@@ -33,7 +33,7 @@ export default function WebdesignPagina() {
       <PublicNav />
 
       <section className="max-w-5xl mx-auto px-5 pt-16 pb-14">
-        <Image src="/brand/vorzaiq-webdesign-logo.svg" alt="VorzaIQ Webdesign" width={230} height={56} priority className="mb-8 h-12 w-auto" />
+        <Image src="/brand/vorzaiq-webdesign-logo.svg" alt="VorzaIQ Webdesign" width={230} height={64} priority className="mb-8 h-14 w-auto" />
         <p className="text-sm font-medium text-violet-600">Voor ondernemers met een verouderde of nog geen website</p>
         <h1 className="mt-3 text-4xl sm:text-5xl font-bold tracking-tight text-gray-900 max-w-3xl leading-tight">
           Een nette website voor uw bedrijf, binnen een week.
@@ -119,7 +119,7 @@ export default function WebdesignPagina() {
       </section>
 
       <div className="max-w-5xl mx-auto px-5 pb-8 flex items-center gap-3 text-sm text-gray-500">
-        <Image src="/brand/vorzaiq-webdesign-logo.svg" alt="" width={115} height={28} className="h-7 w-auto" />
+        <Image src="/brand/vorzaiq-webdesign-logo.svg" alt="" width={115} height={32} className="h-8 w-auto" />
         <span>VorzaIQ Webdesign is een dienst van VorzaIQ, KvK 78546338.</span>
       </div>
       <PublicFooter />
