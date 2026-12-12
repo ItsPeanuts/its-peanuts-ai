@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 112" width="460" height="112" role="img" aria-label="VorzaIQ Webdesign">
+  <title>VorzaIQ Webdesign</title>
+  <defs>
+    <linearGradient id="wdGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6D28D9"/>
+      <stop offset="100%" stop-color="#A78BFA"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Beeldmerk: een browservenster, in het paars van VorzaIQ -->
+  <rect x="8" y="16" width="80" height="80" rx="18" fill="url(#wdGrad)"/>
+  <rect x="24" y="34" width="48" height="40" rx="6" fill="none" stroke="#FFFFFF" stroke-width="4"/>
+  <line x1="24" y1="45" x2="72" y2="45" stroke="#FFFFFF" stroke-width="4"/>
+  <circle cx="31" cy="39.5" r="1.8" fill="#FFFFFF"/>
+  <circle cx="37" cy="39.5" r="1.8" fill="#FFFFFF"/>
+  <rect x="31" y="53" width="20" height="4" rx="2" fill="#FFFFFF"/>
+  <rect x="31" y="61" width="30" height="4" rx="2" fill="#FFFFFF" opacity="0.7"/>
+
+  <!-- Woordmerk, in dezelfde letter als het VorzaIQ-logo -->
+  <text x="110" y="62" font-family="'Arial Black', 'Helvetica Neue', Arial, sans-serif" font-size="40" font-weight="900" letter-spacing="-1.5" fill="#0A0A0A">VORZA<tspan fill="#7C3AED">IQ</tspan></text>
+  <text x="112" y="92" font-family="'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="500" letter-spacing="6" fill="#6B7280">WEBDESIGN</text>
+</svg>
